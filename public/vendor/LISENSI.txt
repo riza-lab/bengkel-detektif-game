@@ -1,0 +1,5 @@
+Library pihak ketiga di folder ini:
+- MindAR 1.2.5 (MIT), https://github.com/hiukim/mind-ar-js, termasuk TensorFlow.js (Apache-2.0)
+- three.js 0.160.1 (MIT), https://threejs.org
+- Preact dan htm (MIT / Apache-2.0), https://preactjs.com
+- Font Barlow dan Barlow Condensed (SIL OFL 1.1), https://github.com/jpt/barlow
